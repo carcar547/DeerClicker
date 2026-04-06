@@ -1,0 +1,35 @@
+:root{
+  --bg:#0f1724; --card:#0b1220; --accent:#8ee4af; --muted:#94a3b8;
+}
+*{box-sizing:border-box}
+body{
+  margin:0; font-family:Inter,Segoe UI,system-ui,Arial;
+  background:linear-gradient(180deg,#071028 0%,#0b1630 100%); color:#e6eef8;
+  min-height:100vh; display:flex; align-items:center; justify-content:center;
+}
+.container{width:960px; max-width:95%; padding:20px}
+header{display:flex; justify-content:space-between; align-items:center; margin-bottom:16px}
+h1{margin:0; font-size:1.6rem; color:var(--accent)}
+.stats{text-align:right}
+#score{font-size:2rem; font-weight:700}
+.game{display:flex; justify-content:center; margin:18px 0}
+.deer{
+  font-size:6rem; width:220px; height:220px; border-radius:20px;
+  border:3px solid rgba(255,255,255,0.06); background:linear-gradient(180deg,#16324a,#0e2434);
+  color:#fff; cursor:pointer; display:flex; align-items:center; justify-content:center;
+  transition:transform .08s ease, box-shadow .12s ease;
+  box-shadow:0 6px 28px rgba(2,6,23,0.6), inset 0 -6px 20px rgba(255,255,255,0.02);
+}
+.deer:active{transform:scale(.96); box-shadow:0 3px 10px rgba(2,6,23,0.7)}
+.upgrades{display:grid; gap:12px}
+.grid{display:flex; flex-wrap:wrap; gap:10px}
+.upgrade{
+  background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(0,0,0,0.06));
+  padding:10px; border-radius:8px; min-width:200px; flex:1 1 200px;
+  border:1px solid rgba(255,255,255,0.03);
+}
+.upgrade button{margin-top:8px; width:100%; padding:8px; border-radius:6px; border:0; background:var(--accent); color:#032; font-weight:600; cursor:pointer}
+.upgrade button:disabled{opacity:.5; cursor:not-allowed}
+footer{display:flex; justify-content:flex-end; margin-top:12px}
+#reset{background:transparent; border:1px solid rgba(255,255,255,0.06); color:var(--muted); padding:6px 10px; border-radius:6px; cursor:pointer}
+.meta-small{font-size:0.9rem; color:var(--muted)}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Deer Clicker</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <h1>Deer Clicker</h1>
+      <div class="stats">
+        <div id="score">0</div>
+        <div id="meta">Per Click: <span id="cpc">1</span> · CPS: <span id="cps">0</span></div>
+      </div>
+    </header>
+
+    <section class="game">
+      <button id="deer" class="deer" title="Click the deer!">🦌</button>
+    </section>
+
+    <section class="upgrades">
+      <h2>Click Upgrades</h2>
+      <div id="click-upgrades" class="grid"></div>
+
+      <h2>Auto Upgrades</h2>
+      <div id="auto-upgrades" class="grid"></div>
+    </section>
+
+    <footer>
+      <button id="reset">Reset</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
